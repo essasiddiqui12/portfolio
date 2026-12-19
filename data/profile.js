@@ -3,7 +3,6 @@ export const profile = {
   title:
     "Frontend / Full-Stack Developer (MERN) — AI-assisted",
   location: "Mumbai, Maharashtra, India",
-  phone: "7738520383",
   email: "essa.siddiquimahan@gmail.com",
   github: "https://github.com/essasiddiqui12",
   aboutShort:
